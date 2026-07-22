@@ -1,0 +1,11 @@
+---
+description: Never read or modify .env or other secret files
+alwaysApply: true
+---
+
+# Protect env and secrets
+
+- **Never read** `.env`, `.env.*`, or other secret/credential files.
+- **Never create, edit, delete, or overwrite** those files.
+- If a new env var is needed, tell the user the variable name to add themselves — do not open or change the file.
+- Do not print, quote, or log secret values if they appear elsewhere by accident.
